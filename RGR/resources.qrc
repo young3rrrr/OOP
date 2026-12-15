@@ -1,0 +1,8 @@
+<RCC>
+    <qresource prefix="/">
+        <file>icons/brightness.png</file>
+        <file>icons/contrast.png</file>
+        <file>icons/rgb.png</file>
+        <file>icons/reset.png</file>
+    </qresource>
+</RCC>

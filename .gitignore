@@ -87,3 +87,6 @@ core.*
 gmon.out
 *.log
 *.dSYM/
+
+# Local assignment documents
+tasks/
